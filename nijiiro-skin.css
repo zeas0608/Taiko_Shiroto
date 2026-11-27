@@ -1,0 +1,52 @@
+
+/* Native 1280x720 sprite coordinates from JpnNijiiro. */
+#home.arcade-shell.hidden{display:none!important}
+#arcadeScene.nj-skin{background:var(--nj-bg) center/100% 100% no-repeat;font-weight:900}
+#arcadeScene.nj-skin:before{background:var(--nj-boxchara) center/100% 100% no-repeat;opacity:1;z-index:0}
+#arcadeScene.nj-skin:after{content:"";position:absolute;inset:0;background:var(--nj-header) center/100% 100% no-repeat;z-index:1;pointer-events:none}
+#arcadeScene.nj-skin .arc-top-left{visibility:hidden}
+#arcadeScene.nj-skin .arc-timer{left:88%;top:3%;width:10.2%;background:none;border:0;box-shadow:none;font-size:6.1cqw;z-index:3}
+#arcadeScene.nj-skin .arc-round{top:22.7%;right:1.9%;width:13.4%;height:4.9%;border:0;background:transparent;box-shadow:none;z-index:3;font-size:1.5cqw;gap:.45cqw}
+#arcadeScene.nj-skin .arc-profile{left:0;top:0;width:100%;height:100%;bottom:auto;z-index:2}
+#arcadeScene.nj-skin .arc-profile .arc-mascot{display:none}
+#arcadeScene.nj-skin .arc-profile:before{content:"";position:absolute;left:0;top:48%;width:23.36%;height:43.33%;background:var(--nj-don) center/contain no-repeat}
+#arcadeScene.nj-skin .arc-stat{display:none}
+#arcadeScene.nj-skin .arc-best{top:47.2%;left:1.8%;width:7.2%;padding:0;line-height:1.05;font-size:.95cqw;background:none;border:0;border-radius:0;box-shadow:none}
+#arcadeScene.nj-skin .arc-best strong{font-size:1.2cqw}
+#arcadeScene.nj-skin .arc-player{left:1.8%;bottom:1.5%;width:16%;height:7%;font-size:1.2cqw}
+#arcadeScene.nj-skin .arc-wheel{left:25.3%;width:49.4%;z-index:2}
+#arcadeScene.nj-skin .arc-row{width:100%;height:12.78%;background:var(--nj-bar) center/100% 100% no-repeat;border:0;border-radius:0;box-shadow:none}
+#arcadeScene.nj-skin .arc-row.current{width:100%;height:28%;background:var(--nj-bar) center/100% 100% no-repeat;border:0;box-shadow:none;outline:0}
+#arcadeScene.nj-skin .arc-row.current:before{content:"";position:absolute;inset:-.4cqw;border:.45cqw solid #fff500;border-radius:1.2cqw;pointer-events:none}
+#arcadeScene.nj-skin .arc-row.folder.current:before{border-color:#fff8d8}
+#arcadeScene.nj-skin .arc-row .arc-label{font-size:2.1cqw}
+#arcadeScene.nj-skin .arc-row.current .arc-label{font-size:2.45cqw}
+#arcadeScene.nj-skin .arc-diff-panel{left:19%;top:5.3%;width:67.03%;height:73.33%;padding:0;background:var(--nj-panel) center/100% 100% no-repeat;border:0;border-radius:0;box-shadow:none;z-index:4}
+#arcadeScene.nj-skin .arc-diff-title{height:30%;margin:2.4% 3%;background:none}
+#arcadeScene.nj-skin .arc-diff-title strong{font-size:3.05cqw}
+#arcadeScene.nj-skin .arc-diff-grid{left:21%;right:auto;bottom:11.7%;width:65.7%;height:44.89%;gap:2.15%}
+#arcadeScene.nj-skin .arc-diff.nj-diffcard{flex:0 0 23.6%;height:100%;background:var(--nj-cards) var(--nj-card-x) 0/671.7557% 100% no-repeat;border:0;border-radius:0;box-shadow:none;justify-content:flex-end;padding:0;gap:0}
+#arcadeScene.nj-skin .arc-diff-grid:has(.nj-diffcard:nth-child(5)){width:77.5%;gap:1.7%}
+#arcadeScene.nj-skin .arc-diff-grid:has(.nj-diffcard:nth-child(5)) .nj-diffcard{flex-basis:18.6%}
+#arcadeScene.nj-skin .arc-diff.nj-diffcard .arc-difficulty-icon,#arcadeScene.nj-skin .arc-diff.nj-diffcard strong{display:none}
+#arcadeScene.nj-skin .arc-diff.nj-diffcard .arc-star{position:absolute;top:70%;left:43%;font-size:1.95cqw;line-height:1}
+#arcadeScene.nj-skin .arc-diff.nj-diffcard .arc-starline{position:absolute;top:80%;font-size:.72cqw;letter-spacing:.01cqw;line-height:1;color:#fff}
+#arcadeScene.nj-skin .arc-diff.nj-diffcard.active{outline:0;box-shadow:none;filter:drop-shadow(0 0 .3cqw #ffff32)}
+#arcadeScene.nj-skin .arc-diff.nj-diffcard.active:before{content:"";position:absolute;inset:-.25cqw;border:.45cqw solid #ffef00;border-radius:1.25cqw;pointer-events:none}
+#arcadeScene.nj-skin .arc-diff.nj-diffcard .arc-1p{top:-3.1cqw;background:var(--nj-cursor) center 0/250% auto no-repeat;border:0;color:transparent;text-shadow:none;-webkit-text-stroke:0}
+#arcadeScene.nj-skin .arc-diff.nj-diffcard .arc-1p:after{display:none}
+#arcadeScene.nj-skin .arc-diff-actions{left:2%;top:43.4%;gap:1.1cqw}
+#arcadeScene.nj-skin .arc-diff-actions button{width:5.9cqw;height:5.9cqw;background:var(--nj-cards) 0 0/1157.9% auto no-repeat;color:transparent;border:0;border-radius:0;box-shadow:none}
+#arcadeScene.nj-skin .arc-diff-actions button:nth-child(2){background-position:10.95% 0}
+#arcadeScene.nj-skin .arc-rainbow.nj-intro-ready{background:var(--nj-intro) center/100% 100% no-repeat!important}
+#arcadeScene.nj-skin .arc-rainbow.nj-intro-ready:before{background:var(--nj-chara) center/100% 100% no-repeat;opacity:1;z-index:1}
+#arcadeScene.nj-skin .arc-intro-title{left:0;top:0;width:100%;height:100%;background:var(--nj-plate) center/100% 100% no-repeat;padding:0 15% 12%;z-index:2;pointer-events:none}
+#arcadeScene.nj-skin .arc-intro-title strong{font-size:3.6cqw}
+#arcadeScene.nj-skin .arc-intro-mascot{display:none}
+#arcadeScene.nj-skin .arc-hint,#arcadeScene.nj-skin .arc-skip{z-index:3}
+#arcadeScene.nj-skin .arc-curtain{width:50%;background:var(--nj-fade) no-repeat;background-size:200% 100%}
+#arcadeScene.nj-skin .arc-curtain.left{background-position:left center}
+#arcadeScene.nj-skin .arc-curtain.right{background-position:right center}
+#stage.nj-skin .arc-game-opening div{background:var(--nj-fade) no-repeat;background-size:200% 100%}
+#stage.nj-skin .arc-game-opening div:first-child{background-position:left center}
+#stage.nj-skin .arc-game-opening div:last-child{background-position:right center}
