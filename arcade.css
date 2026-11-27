@@ -74,3 +74,14 @@
 .arc-spark{position:absolute;color:#fffed6;font-size:3cqw;filter:drop-shadow(0 0 .8cqw #fff);animation:arcTwinkle 1.1s infinite alternate}
 @keyframes arcTwinkle{from{opacity:.15;transform:scale(.4)}to{opacity:1;transform:scale(1.2)}}
 @media(prefers-reduced-motion:reduce){#arcadeScene *,#arcadeScene *:before{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.arc-wheel.shift-up .arc-row{animation:arcShiftUp .18s cubic-bezier(.18,.75,.24,1) both}
+.arc-wheel.shift-down .arc-row{animation:arcShiftDown .18s cubic-bezier(.18,.75,.24,1) both}
+@keyframes arcShiftUp{from{transform:translate(-50%,calc(-50% + var(--row)*7.7cqw + 7.7cqw)) scale(var(--scale,1))}to{transform:translate(-50%,calc(-50% + var(--row)*7.7cqw)) scale(var(--scale,1))}}
+@keyframes arcShiftDown{from{transform:translate(-50%,calc(-50% + var(--row)*7.7cqw - 7.7cqw)) scale(var(--scale,1))}to{transform:translate(-50%,calc(-50% + var(--row)*7.7cqw)) scale(var(--scale,1))}}
+#stage .arc-game-opening{position:absolute;inset:0;z-index:15;overflow:hidden;pointer-events:none}
+.arc-game-opening div{position:absolute;top:0;bottom:0;width:50%;animation:arcGameOpen .6s ease-in-out both}
+.arc-game-opening div:first-child{left:0;--end:-100%;background:linear-gradient(90deg,#a2dc63 0 25%,#ffe23d 25% 50%,#ffad33 50% 75%,#ff6445 75%)}
+.arc-game-opening div:last-child{right:0;--end:100%;background:linear-gradient(90deg,#ee4e99 0 25%,#af70d2 25% 50%,#7189cf 50% 75%,#77dedf 75%)}
+@keyframes arcGameOpen{to{transform:translateX(var(--end))}}
+#home.arcade-shell.arcade-manage{max-width:1100px;margin:auto;padding:12px}
