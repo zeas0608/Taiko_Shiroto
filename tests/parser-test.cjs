@@ -1,0 +1,7 @@
+const fs=require('fs'),assert=require('assert');let s=fs.readFileSync(require('path').join(__dirname,'..','index.html'),'utf8').split('<script>')[1].split('</script>')[0];let parser=s.slice(0,s.indexOf('const dbName='));let test=`
+let a=compile(parseTJA('TITLE:Test\\nBPM:120\\nOFFSET:-1\\nCOURSE:Oni\\n#START\\n1000,\\n#BPMCHANGE 240\\n#MEASURE 3/4\\n1200,\\n#END').charts[0]);assert.deepStrictEqual(a.notes.map(n=>n.t),[0,2,2.1875]);assert.equal(a.duration,2.75);assert.equal(a.segments[0].offset,-1);
+let d=compile(parseTJA('TITLE:Dan\\nBPM:240\\nCOURSE:Dan\\nEXAM1:jp,4,8,m\\n#START\\n#NEXTSONG First,,Other,q.wav,100,0\\n1112,\\n#NEXTSONG Second,,Other,q.wav,100,0\\n1112,\\n#END').charts[0]);assert.equal(d.segments.length,2);assert.equal(d.notes.length,8);assert.equal(d.segments[1].start,1);assert.deepStrictEqual(d.exams.EXAM1,['jp','4','8','m']);
+let r=compile(parseTJA('BPM:120\\nCOURSE:Oni\\nBALLOON:8\\n#START\\n5008,\\n7008,\\n#BRANCHSTART p,50,80\\n#N\\n1000,\\n#E\\n1100,\\n#M\\n1111,\\n#BRANCHEND\\n2000,\\n#END').charts[0]);assert.equal(r.notes[0].end,1.5);assert.equal(r.notes[1].need,8);assert.equal(r.branches.length,1);assert.equal(r.duration,8);assert.equal(r.notes.filter(n=>n.path==='M').length,4);
+let x=parseTJA('TITLE:Multiple\\nBPM:100\\nCOURSE:Easy\\nLEVEL:3\\n#START\\n1000,\\n#END\\nCOURSE:Oni\\nLEVEL:8\\n#START\\n1212,\\n#END');assert.deepStrictEqual(x.charts.map(c=>c.course),[0,3]);
+console.log('PASS: BPM/MEASURE/OFFSET, multi-course, dan segments/EXAM, rolls/balloons/branches');`;
+new Function('assert',parser+test)(assert);
