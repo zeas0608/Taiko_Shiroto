@@ -1,4 +1,4 @@
-# 虹響 NIJIKYO — v0.3.0 開発版
+# 虹響 NIJIKYO — v0.3.1 開発版
 
 [![PLAY NOW - ブラウザで遊ぶ](https://img.shields.io/badge/PLAY_NOW-ブラウザで遊ぶ-e53935?style=for-the-badge&logo=github)](https://zeas0608.github.io/Taiko_Shiroto/)
 
@@ -7,6 +7,11 @@
 GitHub Pagesの公開設定完了後に利用できます。
 
 非公式の独立したTJAプレイヤーです。外部ライブラリ不要。HTML/CSS/JavaScript、Canvas 2D、Web Audio APIで実装しています。公式ゲームの素材・楽曲は同梱していません。
+
+## v0.3.1 — スキンの自動取得
+- 配信許諾のあるJpnNijiiro互換ZIPのHTTPS URLを `skin-source.json` の `url` に設定すると、端末にスキンが未登録の場合、起動時に自動取得・適用・保存します。
+- 個別端末では「曲管理・設定」→「JpnNijiiro スキン」→「URLから適用」でも設定できます。別オリジンの配信元はCORSでサイトからのアクセスを許可する必要があります。
+- 配信元は現時点で未設定です。外部スキン素材本体を公開リポジトリに再配布する許諾は確認できていません。手動ZIP取り込みは引き続き利用できます。
 
 ## v0.3.0 — JpnNijiiro スキン互換
 - 選曲画面右下の「曲管理・設定」→「JpnNijiiro スキン」→「スキンZIPを選択」から、手元の OpenTaiko.zip または無圧縮の選曲用素材パックを取り込む。
