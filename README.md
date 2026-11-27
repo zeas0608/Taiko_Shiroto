@@ -1,4 +1,4 @@
-# 虹響 NIJIKYO — v0.1.0 開発版
+# 虹響 NIJIKYO — v0.2.0 開発版
 
 [![PLAY NOW - ブラウザで遊ぶ](https://img.shields.io/badge/PLAY_NOW-ブラウザで遊ぶ-e53935?style=for-the-badge&logo=github)](https://zeas0608.github.io/Taiko_Shiroto/)
 
@@ -8,11 +8,18 @@ GitHub Pagesの公開設定完了後に利用できます。
 
 非公式の独立したTJAプレイヤーです。外部ライブラリ不要。HTML/CSS/JavaScript、Canvas 2D、Web Audio APIで実装しています。公式ゲームの素材・楽曲は同梱していません。
 
+## v0.2.0 — 選曲から演奏開始まで
+- 16:9のアーケード型縦スクロール選曲画面に変更。ジャンルフォルダ、曲一覧、難易度の順に進みます。
+- 左右カッで選択、ドンで決定。タップ、スワイプ、矢印キーにも対応。
+- 曲の試聴、難易度カード、虹色の幕と曲名表示、幕が開いて演奏開始する演出を追加。
+- 曲の追加・バックアップ・設定は右下の「曲管理・設定」から利用できます。
+- 参考動画の配置と動きに基づく独自描画です。公式の素材そのものは含みません。iPad実機での外観・操作遅延は未検証です。
+
 ## 起動
 - Windows/macOS: index.html を Chrome または Edge 等で開き、内蔵曲「虹の祭り」を選択して演奏スタート。ローカルファイル起動では保存やPWAが制限される場合があります。
 - 推奨: このフォルダで `python -m http.server 8000` を実行して `http://localhost:8000` を開く。
 - iPhone/iPad/Android: HTTPS上で公開したURLをブラウザで開く。iOS/iPadOSではSafariの共有メニューからホーム画面に追加。OSのファイルプレビューから直接実行する方式は非推奨。
-- GitHub Pages: リポジトリのルートに index.html, sw.js, manifest.webmanifest, icon.svg を置き、Settings > Pages > Deploy from a branch > main / root を設定する。公開URLはGitHubの設定完了後に表示されます。
+- GitHub Pages: リポジトリのルートに index.html, arcade.js, arcade.css, arcade-pattern.svg, sw.js, manifest.webmanifest, icon.svg を置き、Settings > Pages > Deploy from a branch > main / root を設定する。公開URLはGitHubの設定完了後に表示されます。
 
 ## 操作
 - D: 左カッ / F: 左ドン / J: 右ドン / K: 右カッ。Esc: 一時停止・戻る。Space: 演奏中に一時停止。練習中のR: リトライ。
@@ -35,7 +42,7 @@ GitHub Pagesの公開設定完了後に利用できます。
 - 本家の厳密な配点・魂ゲージ・大音符の同時打ち・誤色判定・譜面分岐条件は未検証または近似実装です。公式練習と同一精度を保証しません。
 - BPMCHANGE、SCROLL（1次元）、MEASURE、DELAY、GOGO、BARLINE、基本分岐、LYRICに対応。BMSCROLL/HBSCROLLは近似。JPOSSCROLL、DIRECTION、SUDDEN、複素スクロール、特殊音符、映像、SENOTEの変更、細かな派生段位命令は未完成です。
 - 練習の速度変更は音程も変化します。ピッチ維持、カウントイン精密化、タッチ領域編集、詳細な既存スキン互換、キャラクター/ボイスの複数登録、タタコン機種別対応は今後の課題。
-- デザインは初期オリジナル素材と基本演出です。本家相当のグラフィック完成度ではありません。
+- 選曲画面は参考動画に基づいて改良していますが、公式素材は含まず、演奏画面とリザルトは初期の独自デザインです。本家相当のグラフィック完成度ではありません。
 - 実機、HTTPS配信、IndexedDB永続保存、PWAオフライン、物理コントローラー、手動入力遅延の検証は未実施。
 
 ## 検証
