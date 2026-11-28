@@ -1,4 +1,4 @@
-# 虹響 NIJIKYO — v0.3.5 開発版
+# 虹響 NIJIKYO — v0.3.6 開発版
 
 [![PLAY NOW - ブラウザで遊ぶ](https://img.shields.io/badge/PLAY_NOW-ブラウザで遊ぶ-e53935?style=for-the-badge&logo=github)](https://zeas0608.github.io/Taiko_Shiroto/)
 
@@ -76,3 +76,6 @@ GitHub Pagesの公開設定完了後に利用できます。
 
 ## v0.3.5 — OpenTaiko Web移植
 目標を添付OpenTaikoの忠実なWeb移植に変更。選曲と難易度の座標・スプライト描画・裏譜面切替を参照C#コードの値に変更しました。完全移植ではありません。参照元・受入条件と未完了項目は [PORTING.md](PORTING.md) を参照。
+
+## v0.3.6 — 画像表示修正
+画像のデコードを確認してからスキンを有効にする。選曲・曲開始素材をPNGのdata URLに変換し、旧キャッシュを更新。読み込みに失敗した場合は標準画面とエラーを表示する。iPad実機は未検証。
