@@ -50,3 +50,13 @@
 #stage.nj-skin .arc-game-opening div{background:var(--nj-fade) no-repeat;background-size:200% 100%}
 #stage.nj-skin .arc-game-opening div:first-child{background-position:left center}
 #stage.nj-skin .arc-game-opening div:last-child{background-position:right center}
+
+/* Fit the complete 16:9 scene into the browser viewport, including iPad. */
+body:has(#home.arcade-shell:not(.hidden):not(.arcade-manage))>header{display:none}
+#home.arcade-shell:not(.hidden):not(.arcade-manage){min-height:100dvh;display:grid;place-items:center;background:#1e1516}
+#home.arcade-shell:not(.arcade-manage) #arcadeScene{width:min(100vw,177.7778dvh);max-width:none}
+#arcadeScene.nj-skin .arc-diff.nj-diffcard{background-size:671.7557% 100%}
+#modal.nj-result{background:var(--nj-result-bg) center/cover no-repeat,#fff2d9;color:#33242b;max-width:min(960px,96vw);border:3px solid #3e2725;box-shadow:0 0 0 4px #efb33c}
+#modal.nj-result .res-title{background:var(--nj-result-header) center top/100% auto no-repeat,#fff3d7;border-radius:8px;position:relative;padding:28px 8px 12px}
+#modal.nj-result .res-title:after{content:"";position:absolute;right:3%;bottom:5%;width:90px;height:68px;background:var(--nj-result-crown) center/contain no-repeat}
+#modal.nj-result .metrics{background:#fff8e8;border:2px solid #c75a3a;border-radius:10px;padding:8px}

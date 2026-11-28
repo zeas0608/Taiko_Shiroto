@@ -1,4 +1,4 @@
-# 虹響 NIJIKYO — v0.3.2 開発版
+# 虹響 NIJIKYO — v0.3.3 開発版
 
 [![PLAY NOW - ブラウザで遊ぶ](https://img.shields.io/badge/PLAY_NOW-ブラウザで遊ぶ-e53935?style=for-the-badge&logo=github)](https://zeas0608.github.io/Taiko_Shiroto/)
 
@@ -67,3 +67,6 @@ GitHub Pagesの公開設定完了後に利用できます。
 `node tests/parser-test.cjs` で譜面パーサーのテストを実行できます。ChromiumでHTMLを直接読み込ませた検証では、初期画面、演奏開始、停止・終了、ZIP読み込み、通常譜面のオート全良、2曲段位の金合格、設定画面を確認。ブラウザ環境のナビゲーション制限により実URLでの保存・PWA検証は実施できませんでした。
 
 参考フォーマット: https://iepiweidieng.github.io/TJAPlayer3/tja/ および https://iepiweidieng.github.io/TJAPlayer3/TJAPlayer3-AioiLight-docs/doc/tja
+
+## v0.3.3 軽量専用スキン
+専用リンクの暗号鍵で約0.87MBの素材パックを自動取得・復号し、端末内に保存します。選曲、曲開始、演奏（音符・レーン・太鼓・魂ゲージ）、段位条件表示、練習、リザルトの主要素材を適用します。117ファイルの軽量版であり、全フレーム・全効果音・元の解像度の完全互換ではありません。暗号鍵は公開READMEに含めません。
