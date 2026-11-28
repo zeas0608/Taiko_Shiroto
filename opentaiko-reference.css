@@ -1,0 +1,43 @@
+/* Source-referenced native 1280x720 selection layout. */
+#arcadeScene.nj-skin .arc-wheel{inset:0;width:100%;height:100%;perspective:none;display:block}
+#arcadeScene.nj-skin .arc-wheel .arc-row{left:var(--port-x);top:var(--port-y);width:49.375%;height:12.77778%;transform:none;animation:none;transition:none;background:none;box-shadow:none;border:0;border-radius:0;overflow:visible;isolation:isolate}
+#arcadeScene.nj-skin .arc-wheel .arc-row.current{height:34.861111%;left:24.140625%;top:32.569444%;width:51.71875%;z-index:3;justify-content:center}
+#arcadeScene.nj-skin .arc-wheel .arc-row:before,#arcadeScene.nj-skin .arc-wheel .arc-row:after{display:none}
+#arcadeScene.nj-skin .arc-wheel .arc-row .port-sprite{position:absolute;pointer-events:none;background-repeat:no-repeat;z-index:-1}
+#arcadeScene.nj-skin .arc-wheel .arc-row .arc-label{font-size:2.1875cqw;max-width:85%;position:relative}
+#arcadeScene.nj-skin .arc-wheel .arc-row.current .arc-label{font-size:2.1875cqw;position:absolute;top:12%;left:8%;width:84%;text-align:center}
+#arcadeScene.nj-skin .arc-wheel .arc-row.current .arc-sub{position:absolute;top:28%;left:8%;width:84%;text-align:center;font-size:1.25cqw}
+#arcadeScene.nj-skin .arc-wheel .arc-row.current .arc-folder-message{max-width:77%;font-size:1.35cqw;margin-top:2cqw}
+#arcadeScene.nj-skin .arc-wheel .arc-row.current .arc-levels{position:absolute;bottom:10%;left:13%;width:74%;height:22%;margin:0;gap:.3cqw}
+#arcadeScene.nj-skin .arc-levels span{background:none;border:1px solid #4d2e2b;border-radius:.35cqw;background-color:var(--dc);height:100%;flex:1;width:auto;display:flex;align-items:center;justify-content:center}
+#arcadeScene.nj-skin .arc-levels b{position:static;display:inline;font-size:1.65cqw}
+#arcadeScene.nj-skin .arc-wheel .arc-row.current.port-open{animation:portBarOpen .52s both}
+@keyframes portBarOpen{0%,76.9%{clip-path:inset(31% 0 31% 0)}100%{clip-path:inset(0)}}
+#arcadeScene.nj-skin .arc-wheel.closing .arc-row:not(.current){animation:portRowAway .42s ease-in both}
+#arcadeScene.nj-skin .arc-wheel.closing .arc-row.current{animation:portClose .42s ease-in-out both}
+@keyframes portRowAway{to{transform:translateY(calc(var(--port-direction)*65cqw));opacity:0}}
+@keyframes portClose{to{transform:scaleX(0);opacity:0}}
+#arcadeScene.nj-skin .arc-wheel.shift-up .arc-row,#arcadeScene.nj-skin .arc-wheel.shift-down .arc-row{animation:portScroll .18s ease-out both}
+@keyframes portScroll{from{transform:translate(var(--port-dx),var(--port-dy))}to{transform:translate(0,0)}}
+#arcadeScene.nj-skin .arc-timer,#arcadeScene.nj-skin .arc-round{left:0;top:0;width:100%;height:100%;pointer-events:none;display:block;z-index:3;font-size:0}
+#arcadeScene.nj-skin .arc-timer .port-digit,#arcadeScene.nj-skin .arc-round .port-digit{position:absolute;display:block;pointer-events:none;background-repeat:no-repeat}
+#arcadeScene.nj-skin .arc-profile:before{left:0;top:45.833333%;width:23.359375%;height:43.333333%;background-size:100% 100%}
+#arcadeScene.nj-skin:not([data-mode="dan"]) .arc-diff-panel{left:16.484375%;top:3.611111%;width:67.03125%;height:73.333333%;animation:portDifficultyIn .255s linear both;background-size:100% 100%;isolation:isolate}
+@keyframes portDifficultyIn{from{opacity:0}to{opacity:1}}
+#arcadeScene.nj-skin:not([data-mode="dan"]) .arc-diff-panel .arc-diff-title{position:absolute;top:0;left:0;width:100%;height:100%;margin:0;padding:0;display:block;pointer-events:none}
+#arcadeScene.nj-skin:not([data-mode="dan"]) .arc-diff-title strong{position:absolute;left:5%;width:90%;top:21.59%;transform:translateY(-50%);font-size:2.1875cqw;text-align:center}
+#arcadeScene.nj-skin:not([data-mode="dan"]) .arc-diff-title small{position:absolute;left:5%;width:90%;top:29.1667%;transform:translateY(-50%);font-size:1.25cqw;text-align:center}
+#arcadeScene.nj-skin:not([data-mode="dan"]) .arc-diff-grid,#arcadeScene.nj-skin:not([data-mode="dan"]) .arc-diff-actions{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+#arcadeScene.nj-skin:not([data-mode="dan"]) .arc-diff.nj-diffcard,#arcadeScene.nj-skin:not([data-mode="dan"]) .arc-diff-actions .port-action{position:absolute;left:var(--port-x);top:var(--port-y);width:var(--port-w);height:44.69697%;background-image:var(--nj-cards);background-size:var(--port-bgs);background-position:var(--port-bgp);background-repeat:no-repeat;pointer-events:auto;border:0;box-shadow:none;outline:0;border-radius:0;padding:0;color:transparent;display:block}
+#arcadeScene.nj-skin .arc-diff.nj-diffcard:disabled{opacity:1;filter:brightness(.5);cursor:default}
+#arcadeScene.nj-skin .arc-diff.nj-diffcard.active{outline:none;filter:none}
+#arcadeScene.nj-skin .arc-diff.nj-diffcard.active:before{display:none}
+#arcadeScene.nj-skin .arc-diff.nj-diffcard .arc-star{position:absolute;left:50.35%;top:69.7%;font-size:1.796875cqw;color:white;line-height:1;-webkit-text-stroke:.13cqw #512528}
+#arcadeScene.nj-skin .arc-diff.nj-diffcard .arc-starline{position:absolute;left:12.59%;top:80.08%;display:flex;gap:0;color:transparent;font-size:0}
+#arcadeScene.nj-skin .arc-diff.nj-diffcard .arc-starline i{width:.78125cqw;height:1.09375cqw;background:var(--nj-star) center/contain no-repeat;display:block}
+#arcadeScene.nj-skin .arc-diff.nj-diffcard .arc-1p{display:none}
+#arcadeScene.nj-skin .port-diff-cursor{position:absolute;background-repeat:no-repeat;pointer-events:none}
+#arcadeScene.nj-skin .port-diff-cursor.port-cursor-under{z-index:1}
+#arcadeScene.nj-skin .port-diff-cursor.port-cursor-top{z-index:7;animation:portCursorBounce .18s ease-out}
+@keyframes portCursorBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-.78125cqw)}}
+#arcadeScene.nj-skin:not([data-mode="dan"]) .arc-diff-grid{z-index:2}#arcadeScene.nj-skin:not([data-mode="dan"]) .arc-diff-actions{z-index:3}
