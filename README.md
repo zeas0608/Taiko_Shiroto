@@ -1,4 +1,4 @@
-# 虹響 NIJIKYO — v0.3.9 開発版
+# 虹響 NIJIKYO — v0.4.0 開発版
 
 [![PLAY NOW - ブラウザで遊ぶ](https://img.shields.io/badge/PLAY_NOW-ブラウザで遊ぶ-e53935?style=for-the-badge&logo=github)](https://zeas0608.github.io/Taiko_Shiroto/)
 
@@ -88,3 +88,6 @@ GitHub Pagesの公開設定完了後に利用できます。
 
 ## v0.3.9 — 左右交互入力の欠落対策
 タッチ入力を単一の座標領域に変更。Pointer EventsとTouch Eventsを両方処理し、異なる経路の同一接触のみ一対一で重複排除する。入力ログには生イベント、採用した打撃、判定、ミキサー出力開始フレームを記録。iPad実機では未検証。
+
+## v0.4.0 — モバイル入力診断
+左右交互タップでiOSがtouchstart/pointerdown自体を発行しない現象が報告されています（https://developer.apple.com/forums/thread/711928）。実際のtouchesリストから未検出の実接触を取得し、演奏中のジェスチャー抑制、描画頻度の上限、入力イベントのログ記録を追加。存在しないタップを譜面に合わせて補完することはしません。歯車メニューまたは [単独入力テスト](https://zeas0608.github.io/Taiko_Shiroto/touch-test.html?v=040) で入力数を無音・打音ありで比較できます。実機での原因確定・解消確認は未実施。
