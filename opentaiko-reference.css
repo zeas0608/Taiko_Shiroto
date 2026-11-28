@@ -41,3 +41,15 @@
 #arcadeScene.nj-skin .port-diff-cursor.port-cursor-top{z-index:7;animation:portCursorBounce .18s ease-out}
 @keyframes portCursorBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-.78125cqw)}}
 #arcadeScene.nj-skin:not([data-mode="dan"]) .arc-diff-grid{z-index:2}#arcadeScene.nj-skin:not([data-mode="dan"]) .arc-diff-actions{z-index:3}
+
+/* v0.3.7: Frame_Score atlas uses 122 px wide cells, icon strip at y=155. */
+#arcadeScene.nj-skin .arc-wheel .arc-row.current .arc-levels{left:18%;width:74%;bottom:6%;height:24%;gap:0;justify-content:flex-start}
+#arcadeScene.nj-skin .arc-levels span{position:relative;flex:0 0 25%;width:25%;height:100%;background-image:var(--nj-levelcards);background-size:500.819672% 666.666667%;background-position:var(--nj-level-x) 45.588235%;background-repeat:no-repeat;background-color:transparent;border:0;border-radius:0;font-size:0}
+#arcadeScene.nj-skin .arc-levels b{position:absolute;top:26%;right:12%;font-size:1.45cqw;color:white;text-shadow:none;-webkit-text-stroke:.12cqw #35232b}
+#arcadeScene.nj-skin .arc-stat{display:none}
+#arcadeScene.nj-skin .arc-diff-panel{background-color:transparent}
+#arcadeScene.nj-skin .arc-round .port-digit{background-color:transparent}
+#touch,#touch button{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+#touch{gap:0;padding:0;top:58%;bottom:0}
+#touch button{border:0;border-radius:0;background:transparent!important;box-shadow:none;text-shadow:0 1px 4px #251b20;font-size:clamp(12px,1.5vw,20px);opacity:.70}
+#touch button.hit{background:rgba(255,255,255,.13)!important;opacity:1}
