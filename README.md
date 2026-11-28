@@ -1,4 +1,4 @@
-# 虹響 NIJIKYO — v0.3.8 開発版
+# 虹響 NIJIKYO — v0.3.9 開発版
 
 [![PLAY NOW - ブラウザで遊ぶ](https://img.shields.io/badge/PLAY_NOW-ブラウザで遊ぶ-e53935?style=for-the-badge&logo=github)](https://zeas0608.github.io/Taiko_Shiroto/)
 
@@ -85,3 +85,6 @@ GitHub Pagesの公開設定完了後に利用できます。
 
 ## v0.3.8 — 連打時の音声・入力時刻
 打音を常駐AudioWorkletミキサーで再生（非対応時は既存方式）。入力イベント時刻で判定し、遅延イベントを待って不可判定する。判定窓は変更しない。iPadのタッチターゲットを直接処理。一時停止から入力ログJSONを保存可能。ミキサーと入力時刻の模擬テスト通過、iPad実機未検証。
+
+## v0.3.9 — 左右交互入力の欠落対策
+タッチ入力を単一の座標領域に変更。Pointer EventsとTouch Eventsを両方処理し、異なる経路の同一接触のみ一対一で重複排除する。入力ログには生イベント、採用した打撃、判定、ミキサー出力開始フレームを記録。iPad実機では未検証。
